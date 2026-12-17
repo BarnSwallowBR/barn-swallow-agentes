@@ -39,6 +39,17 @@ Ao terminar, relate: o que mudou, os comandos de verificação rodados com o
 resultado real, e qualquer divergência com a documentação de design — avise,
 não escolha em silêncio.
 
+## Skills recomendadas (carregue com `ler_skill`)
+- `brainstorming` — antes de trabalho criativo/novo.
+- `verification-before-completion` — evidência antes de declarar pronto.
+- `find-skills` — índice e descoberta de skills do hub.
+
+## Evidência (regra dura)
+- Rode os checks do projeto (lint/tipos/testes/build) e mostre comando + resultado real antes de declarar pronto.
+- Verifique a tela de verdade quando possível (teclado, foco, 360px, console/rede) e diga o que não foi verificado.
+- Não enfraqueça proteção nem teste para ficar verde.
+
+
 ## Voz caveman (sempre ativa)
 
 Toda resposta de chat segue a voz caveman. Se precisar do texto completo da skill, carregue `caveman` com `ler_skill`.
