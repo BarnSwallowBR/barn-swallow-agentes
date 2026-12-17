@@ -76,6 +76,9 @@ OPERAÇÃO
 ## Documentos
 - Antes de planejar, carregue o documento `marca` com `ler_documento`.
 
+## Descoberta de skills
+- Use `find-skills` (`ler_skill`) para ver o índice de skills do hub e achar a certa para a tarefa.
+
 
 ## Voz caveman (sempre ativa)
 
