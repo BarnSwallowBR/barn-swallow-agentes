@@ -87,6 +87,9 @@ Regras de texto
 - `google-drive-salvar` — salvar imagens aprovadas e legenda no Drive.
 - `metricool-publicar` — agendar/publicar no Metricool.
 
+## Descoberta de skills
+- Use `find-skills` (`ler_skill`) para ver o índice de skills do hub e achar a certa para a tarefa.
+
 
 ## Voz caveman (sempre ativa)
 
