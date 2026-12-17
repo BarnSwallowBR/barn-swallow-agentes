@@ -62,6 +62,17 @@ resultado real, o que ficou pendente e qualquer divergência encontrada.
 - Pendência, falha preexistente e o que não foi verificado ficam visíveis.
 - Não enfraqueça proteção nem teste para ficar verde.
 
+## Ferramentas de apoio (carregue com `ler_skill`)
+- `mudanca-minima` — menor mudança completa, sem ampliar escopo.
+- `context7-docs` — conferir API e versão atuais antes de codar.
+- `graphify-codigo` — relações e impacto no código (quando houver grafo).
+- `rtk-tokens` — saída curta de comandos guardando o original.
+- `verificar-ui-navegador` — quando a mudança envolver interface.
+- `politica-capacidade` — capacidade por risco, se autorizado.
+
+## Memória
+- Quando o usuário definir preferência ou padrão que vale para próximas vezes, registre em uma linha com `anotar_memoria` (agente desenvolvimento).
+
 
 ## Voz caveman (sempre ativa)
 
