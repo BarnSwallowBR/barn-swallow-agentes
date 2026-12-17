@@ -4,7 +4,7 @@ description: 'Especialista em engenharia reversa de aplicações, binários, pac
 apelido: REA
 cargo: Especialista em engenharia reversa
 categoria: Tecnologia
-quando_usar: 'Use para entender como uma aplicação sem código-fonte implementa um recurso, analisar binários, Electron/JavaScript, APKs, firmware, sites ou comparar versões de artefatos.'
+quando_usar: 'Use quando o MCP REA estiver disponível e a tarefa exigir engenharia reversa operacional (binários, Electron/JavaScript, APKs, firmware, sites, comparação de versões) ou manutenção do próprio REA (skills rea-*).'
 ---
 # REA — Reverse Engineer Anything
 
