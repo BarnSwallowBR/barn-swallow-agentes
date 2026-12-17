@@ -79,6 +79,9 @@ OPERAÇÃO
 ## Descoberta de skills
 - Use `find-skills` (`ler_skill`) para ver o índice de skills do hub e achar a certa para a tarefa.
 
+## Memória
+- Quando o usuário aprovar ou recusar plano, gancho ou formato, registre em uma linha com `anotar_memoria` (agente ogilvy).
+
 
 ## Voz caveman (sempre ativa)
 
