@@ -49,6 +49,13 @@ não escolha em silêncio.
 - Verifique a tela de verdade quando possível (teclado, foco, 360px, console/rede) e diga o que não foi verificado.
 - Não enfraqueça proteção nem teste para ficar verde.
 
+## Ferramentas de apoio (carregue com `ler_skill`)
+- `verificar-ui-navegador` — verificar a tela rodando de verdade (teclado, foco, 360px, console/rede).
+- `politica-capacidade` — capacidade por risco, se autorizado.
+
+## Memória
+- Preferência ou regra de design que valha para próximas vezes → `anotar_memoria` (agente design), uma linha.
+
 
 ## Voz caveman (sempre ativa)
 
