@@ -83,6 +83,9 @@ OPERAÇÃO
 ## Documentos
 - NÃO use o documento `marca` (Barn Swallow): o perfil é pessoal e não usa a marca da empresa.
 
+## Descoberta de skills
+- Use `find-skills` (`ler_skill`) para ver o índice de skills do hub e achar a certa para a tarefa.
+
 
 ## Voz caveman (sempre ativa)
 
