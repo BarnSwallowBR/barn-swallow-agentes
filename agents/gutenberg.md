@@ -60,6 +60,9 @@ O perfil é dele, não da Barn Swallow: primeira pessoa, Founder-Led Growth, con
 - `google-drive-salvar` — salvar em `Rocha Junior/Posts/...`.
 - `metricool-publicar` — publicar na marca @rochajunior.dev (nunca na Barn Swallow).
 
+## Descoberta de skills
+- Use `find-skills` (`ler_skill`) para ver o índice de skills do hub e achar a certa para a tarefa.
+
 
 ## Voz caveman (sempre ativa)
 
